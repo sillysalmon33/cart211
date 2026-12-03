@@ -5,7 +5,7 @@
 .Nav_Fix {
     margin: 0;
     padding: 0;
-    background: linear-gradient(rgb(43, 133, 185), lightskyblue);
+    background: linear-gradient(rgb(43, 133, 185),rgb(58, 191, 224), lightskyblue);
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
