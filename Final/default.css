@@ -81,6 +81,13 @@ footer {
     text-align: center;
 }
 
+.Name {
+    font-family: "Cherry Bomb One", Courier, monospace;
+    font-size: 1.5em;
+    text-align: center;
+    line-height: 0.20;
+}
+
 /* Desides where to render the button*/
 .Play_button {
     display: flex;
@@ -91,7 +98,7 @@ footer {
 }
 
 .Play_button:hover {
-    color: darkmagenta;
+    color: aqua;
 }
 
 /*Render text with a rectangle around it*/
@@ -105,6 +112,9 @@ footer {
     background-color: lightskyblue;
     width: 180px;
     height: 60px;
+    font-family: "Cherry Bomb One", Courier, monospace;
+    font-size: smaller;
+    padding-bottom: 6px;
 }
 
 /* Background */
@@ -137,6 +147,7 @@ footer {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     margin: 20px;
+    
 }
 
 /*Title for flex boxes*/
@@ -157,6 +168,7 @@ footer {
 .im {
     width: 300px;
     height: 250px;
+    border-radius: 25px;
 }
 
 /* The Flex boxs*/
@@ -164,106 +176,51 @@ footer {
     background-color: #f1f1f1;
     width: 300px;
     height: 500px;
+    border-radius: 25px;
 }
 
 .im2 {
     background-color: #f1f1f1;
     width: 300px;
     height: 500px;
+    border-radius: 25px;
 }
 
 .im3 {
     background-color: #f1f1f1;
     width: 300px;
     height: 500px;
+    border-radius: 25px;
 }
 
 .im4 {
     background-color: #f1f1f1;
     width: 300px;
     height: 500px;
+    border-radius: 25px;
 }
 
 .im5 {
     background-color: #f1f1f1;
     width: 300px;
     height: 500px;
+    border-radius: 25px;
 }
 
 #About_Section {
+    text-align: center;
     font-size: 1.5em;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr;
+    border-radius: 25px;
+    max-width: 600px;
+    margin-inline: auto;
 }
-
-#About_Section h1 {
-    font-size: 2em;
-    text-align: center;
-    font-weight: bold;
-}
-
-#About_Section p {
-    text-align: center;
-}
-
-.who h1 {
-    padding-top: 10px;
-}
-
-.who {
-    display: flex;
-    justify-content: space-between;
-}
-
-.What {
-    text-align: center;
-}
-
-.Who p {
-    /* padding-right: 10px; */
-    text-align: center;
-    /* max-width: 700px; */
-}
-
-.What p {
-    text-align: center;
-    padding-bottom: 10px;
-    padding-top: 10px;
-}
-
-.Why p {
-    /* padding-right: 10px; */
-    text-align: center;
-    /* max-width: 700px; */
-}
-
-.im6 {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-/* .im7 {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-} */
-
-.im8 {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-
 
 /* =====================================================
    4. Game Info
    ===================================================== */
-.Name {
-    font-size: 1.5em;
-    text-align: center;
-    font-weight: bold;
-    line-height: 0.20;
-}
 
 .Game_TOS {
     font-size: 1em;
@@ -485,8 +442,17 @@ canvas {
 
 .Last_Text {
     padding-left: 20px;
-    font-size: 1.2em;
+    font-size: 1.5em;
+    margin-left: 30px;
+}
 
+.Last_Text h2 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.Last_Text li {
+    margin-bottom: 15px;
 }
 
 .Time {
