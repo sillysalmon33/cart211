@@ -5,7 +5,7 @@
 .Nav_Fix {
     margin: 0;
     padding: 0;
-    background: linear-gradient(rgb(43, 133, 185),rgb(58, 191, 224), lightskyblue);
+    background: linear-gradient(rgb(100, 149, 237), rgb(43, 133, 185),rgb(58, 191, 224), lightskyblue, rgb(100, 149, 237));
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
@@ -98,7 +98,7 @@ footer {
 }
 
 .Play_button:hover {
-    color: aqua;
+    color: rgb(100, 149, 237);
 }
 
 /*Render text with a rectangle around it*/
@@ -210,7 +210,7 @@ footer {
 #About_Section {
     text-align: center;
     font-size: 1.5em;
-    background-color: white;
+    background-color: #f1f1f1;
     display: grid;
     grid-template-columns: 1fr;
     border-radius: 25px;
@@ -373,7 +373,7 @@ background-color: lightpink;
 }
 
 .Terms p {
-    font-size: 1.3em;
+    font-size: 1.8em;
 }
 
 .Terms h1 {

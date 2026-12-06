@@ -62,7 +62,7 @@ async function setup() {
  * draws a background and loads code to create bubbles
 */
 function draw() {
-    background(50, 35, 90)
+    background(100, 149, 237)
     //creates a timer for how long the project was running
     TotalTime = floor(millis() / 1000);
     let TotalMinutes = floor(TotalTime / 60);
