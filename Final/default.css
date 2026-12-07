@@ -5,7 +5,7 @@
 .Nav_Fix {
     margin: 0;
     padding: 0;
-    background: linear-gradient(rgb(100, 149, 237), rgb(43, 133, 185),rgb(58, 191, 224), lightskyblue, rgb(100, 149, 237));
+    background: linear-gradient(rgb(100, 149, 237), rgb(43, 133, 185), rgb(58, 191, 224), lightskyblue, rgb(100, 149, 237));
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
@@ -147,7 +147,7 @@ footer {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     margin: 20px;
-    
+
 }
 
 /*Title for flex boxes*/
@@ -370,10 +370,12 @@ background-color: lightpink;
 .Terms {
     padding-left: 30px;
     padding-right: 30px;
+
 }
 
 .Terms p {
     font-size: 1.8em;
+    line-height: 2.5;
 }
 
 .Terms h1 {
